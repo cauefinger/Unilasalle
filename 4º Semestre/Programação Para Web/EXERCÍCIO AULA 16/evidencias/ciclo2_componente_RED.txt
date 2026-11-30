@@ -1,0 +1,206 @@
+> npx vitest run src/App.test.jsx   (RED - ciclo 2: componente)
+
+ RUN  v5.1.0 C:/Users/finge/Downloads/exemplo_aula16_filtro_status
+
+ ❯ src/App.test.jsx (5 tests | 1 failed) 2090ms
+   ❯ App (5)
+     × queries again and updates the list when "Confirmada" is selected 23ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/App.test.jsx > App > queries again and updates the list when "Confirmada" is selected
+TestingLibraryElementError: Unable to find a label with the text of: Filtrar por status
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<header>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"eyebrow"[39m
+      [36m>[39m
+        [0mAula 16 · TDD e qualidade[0m
+      [36m</p>[39m
+      [36m<h1>[39m
+        [0mReservaLab[0m
+      [36m</h1>[39m
+      [36m<p>[39m
+        [0mEquipamentos acadêmicos, períodos explícitos e conflitos visíveis.[0m
+      [36m</p>[39m
+    [36m</header>[39m
+    [36m<main>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0mEquipamentos[0m
+        [36m</h2>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"cards"[39m
+        [36m>[39m
+          [36m<article[39m
+            [33mclass[39m=[32m"card"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"badge ok"[39m
+            [36m>[39m
+              [0mDisponível[0m
+            [36m</span>[39m
+            [36m<h3>[39m
+              [0mProjetor A[0m
+            [36m</h3>[39m
+            [36m<p>[39m
+              [0mPatrimônio [0m
+              [0mPAT-001[0m
+            [36m</p>[39m
+          [36m</article>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel form-panel"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mFluxo protegido[0m
+          [36m</p>[39m
+          [36m<h2>[39m
+            [0mNova reserva[0m
+          [36m</h2>[39m
+          [36m<p>[39m
+            [0mA chave fica apenas na memória desta página e é enviada no cabeçalho do POST.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<form>[39m
+          [36m<label>[39m
+            [0mEquipamento[0m
+            [36m<select[39m
+              [33maria-label[39m=[32m"Equipamento"[39m
+              [33mrequired[39m=[32m""[39m
+            [36m>[39m
+              [36m<option[39m
+                [33mvalue[39m=[32m""[39m
+              [36m>[39m
+                [0mSelecione[0m
+              [36m</option>[39m
+              [36m<option[39m
+                [33mvalue[39m=[32m"1"[39m
+              [36m>[39m
+                [0mProjetor A[0m
+              [36m</option>[39m
+            [36m</select>[39m
+          [36m</label>[39m
+          [36m<label>[39m
+            [0mSolicitante[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"120"[39m
+              [33mrequired[39m=[32m""[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<label>[39m
+            [0mInício[0m
+            [36m<input[39m
+              [33mrequired[39m=[32m""[39m
+              [33mtype[39m=[32m"datetime-local"[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<label>[39m
+            [0mFim[0m
+            [36m<input[39m
+              [33mrequired[39m=[32m""[39m
+              [33mtype[39m=[32m"datetime-local"[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<label>[39m
+            [0mChave da API[0m
+            [36m<input[39m
+              [33mautocomplete[39m=[32m"off"[39m
+              [33mrequired[39m=[32m""[39m
+              [33mtype[39m=[32m"password"[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button>[39m
+            [0mCriar reserva[0m
+          [36m</button>[39m
+        [36m</form>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0mReservas[0m
+        [36m</h2>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"table-wrap"[39m
+        [36m>[39m
+          [36m<table>[39m
+            [36m<thead>[39m
+              [36m<tr>[39m
+                [36m<th>[39m
+                  [0mEquipamento[0m
+                [36m</th>[39m
+                [36m<th>[39m
+                  [0mSolicitante[0m
+                [36m</th>[39m
+                [36m<th>[39m
+                  [0mPeríodo[0m
+                [36m</th>[39m
+                [36m<th>[39m
+                  [0mStatus[0m
+                [36m</th>[39m
+              [36m</tr>[39m
+            [36m</thead>[39m
+            [36m<tbody>[39m
+              [36m<tr>[39m
+                [36m<td>[39m
+                  [0mProjetor A[0m
+                [36m</td>[39m
+                [36m<td>[39m
+                  [0mLia[0m
+                [36m</td>[39m
+                [36m<td>[39m
+                  [0m20/11/2026, 09:00 — 20/11/2026, 10:00[0m
+                [36m</td>[39m
+                [36m<td>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"badge status-confirmada"[39m
+                  [36m>[39m
+                    [0mconfirmada[0m
+                  [36m</span>[39m
+                [36m</td>[39m
+              [36m</tr>[39m
+            [36m</tbody>[39m
+          [36m</table>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+    [36m</main>[39m
+    [36m<footer>[39m
+      [0mGET público · POST com X-API-Key · PHP 8.2 + MariaDB 10.5[0m
+    [36m</footer>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ getAllByLabelText node_modules/@testing-library/dom/dist/queries/label-text.js:111:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/App.test.jsx:57:37
+     55|       reservas: [{ id: 12, equipamento_id: 1, equipamento_nome: 'Proje…
+     56|     })
+     57|     await user.selectOptions(screen.getByLabelText('Filtrar por status…
+       |                                     ^
+     58|     expect(loadCatalog).toHaveBeenLastCalledWith('confirmada')
+     59|     expect(await screen.findByText(/Rui/)).toBeInTheDocument()
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 4 passed (5)
+   Start at  11:11:05
+   Duration  5.52s (tests 39%, environment 37%, setup 13%, import 8%, transform 2%)
+
+exit code: 1

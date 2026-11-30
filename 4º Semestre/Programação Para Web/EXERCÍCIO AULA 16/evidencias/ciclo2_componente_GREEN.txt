@@ -1,0 +1,16 @@
+# GREEN - ciclo 2: componente (Vitest completo; PHP nao reexecutado neste ponto: Docker indisponivel por falta de espaco em disco)
+> npm test
+
+> aula16-qualidade-reservas@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.0 C:/Users/finge/Downloads/exemplo_aula16_filtro_status
+
+
+ Test Files  4 passed (4)
+      Tests  13 passed (13)
+   Start at  11:11:35
+   Duration  8.22s (environment 68%, setup 16%, tests 10%, import 3%, transform 2%)
+
+exit code: 0

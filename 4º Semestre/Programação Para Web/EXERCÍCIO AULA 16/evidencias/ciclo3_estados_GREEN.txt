@@ -1,0 +1,22 @@
+# GREEN - ciclo 3: estados do filtro (Vitest completo e lint; PHP nao reexecutado: Docker indisponivel por falta de espaco em disco)
+> npm test
+
+> aula16-qualidade-reservas@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.0 C:/Users/finge/Downloads/exemplo_aula16_filtro_status
+
+
+ Test Files  4 passed (4)
+      Tests  18 passed (18)
+   Start at  11:12:20
+   Duration  9.75s (environment 69%, setup 15%, tests 12%, import 3%, transform 1%)
+
+exit code: 0
+> npm run lint
+
+> aula16-qualidade-reservas@1.0.0 lint
+> eslint . --max-warnings=0
+
+exit code: 0

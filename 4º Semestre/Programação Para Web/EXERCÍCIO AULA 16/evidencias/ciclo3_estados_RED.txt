@@ -1,0 +1,560 @@
+> npx vitest run src/App.test.jsx   (RED - ciclo 3: estados do filtro)
+
+ RUN  v5.1.0 C:/Users/finge/Downloads/exemplo_aula16_filtro_status
+
+ ❯ src/App.test.jsx (10 tests | 4 failed) 3888ms
+   ❯ App (10)
+     × shows loading instead of the previous list while a filtered query is pending 103ms
+     × explains that no reservation has the selected status 1082ms
+     × shows the error of a failed filtered query without keeping the previous list 98ms
+     × ignores a slow response from a filter that is no longer selected 169ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 4 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/App.test.jsx > App > shows loading instead of the previous list while a filtered query is pending
+TestingLibraryElementError: Unable to find an element with the text: Carregando…. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<header>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"eyebrow"[39m
+      [36m>[39m
+        [0mAula 16 · TDD e qualidade[0m
+      [36m</p>[39m
+      [36m<h1>[39m
+        [0mReservaLab[0m
+      [36m</h1>[39m
+      [36m<p>[39m
+        [0mEquipamentos acadêmicos, períodos explícitos e conflitos visíveis.[0m
+      [36m</p>[39m
+    [36m</header>[39m
+    [36m<main>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0mEquipamentos[0m
+        [36m</h2>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"cards"[39m
+        [36m>[39m
+          [36m<article[39m
+            [33mclass[39m=[32m"card"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"badge ok"[39m
+            [36m>[39m
+              [0mDisponível[0m
+            [36m</span>[39m
+            [36m<h3>[39m
+              [0mProjetor A[0m
+            [36m</h3>[39m
+            [36m<p>[39m
+              [0mPatrimônio [0m
+              [0mPAT-001[0m
+            [36m</p>[39m
+          [36m</article>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel form-panel"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mFluxo protegido[0m
+          [36m</p>[39m
+          [36m<h2>[39m
+            [0mNova reserva[0m
+          [36m</h2>[39m
+          [36m<p>[39m
+            [0mA chave fica apenas na memória desta página e é enviada no cabeçalho do POST.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<form>[39m
+          [36m<label>[39m
+            [0mEquipamento[0m
+            [36m<select[39m
+              [33maria-label[39m=[32m"Equipamento"[39m
+              [33mrequired[39m=[32m""[39m
+            [36m>[39m
+              [36m<option[39m
+                [33mvalue[39m=[32m""[39m
+              [36m>[39m
+                [0mSelecione[0m
+              [36m</option>[39m
+              [36m<option[39m
+                [33mvalue[39m=[32m"1"[39m
+              [36m>[39m
+                [0mProjetor A[0m
+              [36m</option>[39m
+            [36m</select>[39m
+          [36m</label>[39m
+          [36m<label>[39m
+            [0mSolicitante[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"120"[39m
+              [33mrequired[39m=[32m""[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<label>[39m
+            [0mInício[0m
+            [36m<input[39m
+              [33mrequired[39m=[32m""[39m
+              [33mtype[39m=[32m"datetime-local"[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<label>[39m
+            [0mFim[0m
+            [36m<input[39m
+              [33mrequired[39m=[32m""[39m
+              [33mtype[39m=[32m"datetime-local"[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<label>[39m
+            [0mChave da API[0m
+            [36m<input[39m
+              [33mautocomplete[39m=[32m"off"[39m
+              [33mrequired[39m=[32m""[39m
+              [33mtype[39m=[32m"password"[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button>[39m
+            [0mCriar reserva[0m
+          [36m</button>[39m
+        [36m</form>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0mReservas[0m
+        [36m</h2>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"status-filter"[39m
+        [36m>[39m
+          [0mFiltrar por status[0m
+          [36m<select>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0mTodas[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"pendente"[39m
+            [36m>[39m
+              [0mPendente[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"confirmada"[39m
+            [36m>[39m
+              [0mConfirmada[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"cancelada"[39m
+            [36m>[39m
+              [0mCancelada[0m
+            [36m</option>[39m
+          [36m</select>[39m
+        [36m</label>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"table-wrap"[39m
+        [36m>[39m
+          [36m<table>[39m
+            [36m<thead>[39m
+              [36m<tr>[39m
+                [36m<th>[39m
+                  [0mEquipamento[0m
+                [36m</th>[39m
+                [36m<th>[39m
+                  [0mSolicitante[0m
+                [36m</th>[39m
+                [36m<th>[39m
+                  [0mPeríodo[0m
+                [36m</th>[39m
+                [36m<th>[39m
+                  [0mStatus[0m
+                [36m</th>[39m
+              [36m</tr>[39m
+            [36m</thead>[39m
+            [36m<tbody>[39m
+              [36m<tr>[39m
+                [36m<td>[39m
+                  [0mProjetor A[0m
+                [36m</td>[39m
+                [36m<td>[39m
+                  [0mLia[0m
+                [36m</td>[39m
+                [36m<td>[39m
+                  [0m20/11/2026, 09:00 — 20/11/2026, 10:00[0m
+                [36m</td>[39m
+                [36m<td>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"badge status-confirmada"[39m
+                  [36m>[39m
+                    [0mconfirmada[0m
+                  [36m</span>[39m
+                [36m</td>[39m
+              [36m</tr>[39m
+            [36m</tbody>[39m
+          [36m</table>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+    [36m</main>[39m
+    [36m<footer>[39m
+      [0mGET público · POST com X-API-Key · PHP 8.2 + MariaDB 10.5[0m
+    [36m</footer>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/App.test.jsx:78:19
+     76|     loadCatalog.mockReturnValueOnce(new Promise(() => {}))
+     77|     await user.selectOptions(screen.getByLabelText('Filtrar por status…
+     78|     expect(screen.getByText('Carregando…')).toBeInTheDocument()
+       |                   ^
+     79|     expect(screen.queryByText(/Lia/)).not.toBeInTheDocument()
+     80|     expect(screen.queryByText(/Nenhuma reserva/)).not.toBeInTheDocumen…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/4]⎯
+
+ FAIL  src/App.test.jsx > App > explains that no reservation has the selected status
+TestingLibraryElementError: Unable to find an element with the text: Nenhuma reserva com esse status.. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<header>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"eyebrow"[39m
+      [36m>[39m
+        [0mAula 16 · TDD e qualidade[0m
+      [36m</p>[39m
+      [36m<h1>[39m
+        [0mReservaLab[0m
+      [36m</h1>[39m
+      [36m<p>[39m
+        [0mEquipamentos acadêmicos, períodos explícitos e conflitos visíveis.[0m
+      [36m</p>[39m
+    [36m</header>[39m
+    [36m<main>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0mEquipamentos[0m
+        [36m</h2>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"cards"[39m
+        [36m/>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel form-panel"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mFluxo protegido[0m
+          [36m</p>[39m
+          [36m<h2>[39m
+            [0mNova reserva[0m
+          [36m</h2>[39m
+          [36m<p>[39m
+            [0mA chave fica apenas na memória desta página e é enviada no cabeçalho do POST.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<form>[39m
+          [36m<label>[39m
+            [0mEquipamento[0m
+            [36m<select[39m
+              [33maria-label[39m=[32m"Equipamento"[39m
+              [33mrequired[39m=[32m""[39m
+            [36m>[39m
+              [36m<option[39m
+                [33mvalue[39m=[32m""[39m
+              [36m>[39m
+                [0mSelecione[0m
+              [36m</option>[39m
+            [36m</select>[39m
+          [36m</label>[39m
+          [36m<label>[39m
+            [0mSolicitante[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"120"[39m
+              [33mrequired[39m=[32m""[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<label>[39m
+            [0mInício[0m
+            [36m<input[39m
+              [33mrequired[39m=[32m""[39m
+              [33mtype[39m=[32m"datetime-local"[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<label>[39m
+            [0mFim[0m
+            [36m<input[39m
+              [33mrequired[39m=[32m""[39m
+              [33mtype[39m=[32m"datetime-local"[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<label>[39m
+            [0mChave da API[0m
+            [36m<input[39m
+              [33mautocomplete[39m=[32m"off"[39m
+              [33mrequired[39m=[32m""[39m
+              [33mtype[39m=[32m"password"[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button>[39m
+            [0mCriar reserva[0m
+          [36m</button>[39m
+        [36m</form>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0mReservas[0m
+        [36m</h2>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"status-filter"[39m
+        [36m>[39m
+          [0mFiltrar por status[0m
+          [36m<select>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0mTodas[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"pendente"[39m
+            [36m>[39m
+              [0mPendente[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"confirmada"[39m
+            [36m>[39m
+              [0mConfirmada[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"cancelada"[39m
+            [36m>[39m
+              [0mCancelada[0m
+            [36m</option>[39m
+          [36m</select>[39m
+        [36m</label>[39m
+        [36m<p>[39m
+          [0mNenhuma reserva cadastrada.[0m
+        [36m</p>[39m
+      [36m</section>[39m
+    [36m</main>[39m
+    [36m<footer>[39m
+      [0mGET público · POST com X-API-Key · PHP 8.2 + MariaDB 10.5[0m
+    [36m</footer>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<header>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"eyebrow"[39m
+      [36m>[39m
+        [0mAula 16 · TDD e qualidade[0m
+      [36m</p>[39m
+      [36m<h1>[39m
+        [0mReservaLab[0m
+      [36m</h1>[39m
+      [36m<p>[39m
+        [0mEquipamentos acadêmicos, períodos explícitos e conflitos visíveis.[0m
+      [36m</p>[39m
+    [36m</header>[39m
+    [36m<main>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0mEquipamentos[0m
+        [36m</h2>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"cards"[39m
+        [36m/>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel form-panel"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mFluxo protegido[0m
+          [36m</p>[39m
+          [36m<h2>[39m
+            [0mNova reserva[0m
+          [36m</h2>[39m
+          [36m<p>[39m
+            [0mA chave fica apenas na memória desta página e é enviada no cabeçalho do POST.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<form>[39m
+          [36m<label>[39m
+            [0mEquipamento[0m
+            [36m<select[39m
+              [33maria-label[39m=[32m"Equipamento"[39m
+              [33mrequired[39m=[32m""[39m
+            [36m>[39m
+              [36m<option[39m
+                [33mvalue[39m=[32m""[39m
+              [36m>[39m
+                [0mSelecione[0m
+              [36m</option>[39m
+            [36m</select>[39m
+          [36m</label>[39m
+          [36m<label>[39m
+            [0mSolicitante[0m
+            [36m<input[39m
+              [33mmaxlength[39m=[32m"120"[39m
+              [33mrequired[39m=[32m""[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<label>[39m
+            [0mInício[0m
+            [36m<input[39m
+              [33mrequired[39m=[32m""[39m
+              [33mtype[39m=[32m"datetime-local"[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<label>[39m
+            [0mFim[0m
+            [36m<input[39m
+              [33mrequired[39m=[32m""[39m
+              [33mtype[39m=[32m"datetime-local"[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<label>[39m
+            [0mChave da API[0m
+            [36m<input[39m
+              [33mautocomplete[39m=[32m"off"[39m
+              [33mrequired[39m=[32m""[39m
+              [33mtype[39m=[32m"password"[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+          [36m</label>[39m
+          [36m<button>[39m
+            [0mCriar reserva[0m
+          [36m</button>[39m
+        [36m</form>[39m
+      [36m</section>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"panel"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0mReservas[0m
+        [36m</h2>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"status-filter"[39m
+        [36m>[39m
+          [0mFiltrar por status[0m
+          [36m<select>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0mTodas[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"pendente"[39m
+            [36m>[39m
+              [0mPendente[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"confirmada"[39m
+            [36m>[39m
+              [0mConfirmada[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"cancelada"[39m
+            [36m>[39m
+              [0mCancelada[0m
+            [36m</option>[39m
+          [36m</select>[39m
+        [36m</label>[39m
+        [36m<p>[39m
+          [0mNenhuma reserva cadastrada.[0m
+        [36m</p>[39m
+      [36m</section>[39m
+    [36m</main>[39m
+    [36m<footer>[39m
+      [0mGET público · POST com X-API-Key · PHP 8.2 + MariaDB 10.5[0m
+    [36m</footer>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/App.test.jsx:89:25
+     87|     loadCatalog.mockResolvedValueOnce({ equipamentos: [], reservas: []…
+     88|     await user.selectOptions(screen.getByLabelText('Filtrar por status…
+     89|     expect(await screen.findByText('Nenhuma reserva com esse status.')…
+       |                         ^
+     90|   })
+     91|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/4]⎯
+
+ FAIL  src/App.test.jsx > App > shows the error of a failed filtered query without keeping the previous list
+Error: expect(element).not.toBeInTheDocument()
+
+expected document not to contain element, found <td>
+  Lia
+</td> instead
+ ❯ src/App.test.jsx:99:43
+     97|     await user.selectOptions(screen.getByLabelText('Filtrar por status…
+     98|     expect(await screen.findByRole('alert')).toHaveTextContent('Falha …
+     99|     expect(screen.queryByText(/Lia/)).not.toBeInTheDocument()
+       |                                           ^
+    100|     expect(screen.queryByText(/Nenhuma reserva/)).not.toBeInTheDocumen…
+    101|   })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/4]⎯
+
+ FAIL  src/App.test.jsx > App > ignores a slow response from a filter that is no longer selected
+Error: expect(element).not.toBeInTheDocument()
+
+expected document not to contain element, found <td>
+  Otto
+</td> instead
+ ❯ src/App.test.jsx:115:44
+    113|     await screen.findByText(/Nina/)
+    114|     await act(async () => { answerSlowQuery({ equipamentos: [], reserv…
+    115|     expect(screen.queryByText(/Otto/)).not.toBeInTheDocument()
+       |                                            ^
+    116|     expect(screen.getByText(/Nina/)).toBeInTheDocument()
+    117|   })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/4]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  4 failed | 6 passed (10)
+   Start at  11:11:59
+   Duration  7.45s (tests 54%, environment 31%, setup 7%, import 6%, transform 2%)
+
+exit code: 1

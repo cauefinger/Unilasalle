@@ -1,0 +1,37 @@
+> npm run quality
+
+> aula16-qualidade-reservas@1.0.0 quality
+> npm run lint && npm run test && npm run build
+
+
+> aula16-qualidade-reservas@1.0.0 lint
+> eslint . --max-warnings=0
+
+
+> aula16-qualidade-reservas@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.0 C:/Users/finge/Downloads/exemplo_aula16_filtro_status
+
+
+ Test Files  4 passed (4)
+      Tests  18 passed (18)
+   Start at  11:33:50
+   Duration  7.38s (environment 61%, setup 19%, tests 14%, import 4%, transform 1%)
+
+
+> aula16-qualidade-reservas@1.0.0 build
+> vite build && node scripts/copy-api.js
+
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 21 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.45 kB │ gzip:  0.31 kB
+dist/assets/index-BrnkzaJP.css    2.29 kB │ gzip:  0.98 kB
+dist/assets/index-C1ItvvJ-.js   225.29 kB │ gzip: 70.56 kB
+
+✓ built in 186ms
+exit code: 0

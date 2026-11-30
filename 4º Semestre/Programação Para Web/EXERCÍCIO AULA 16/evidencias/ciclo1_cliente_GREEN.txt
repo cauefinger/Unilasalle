@@ -1,0 +1,20 @@
+# GREEN - ciclo 1: cliente HTTP (suite completa)
+> npm test
+
+> aula16-qualidade-reservas@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.0 C:/Users/finge/Downloads/exemplo_aula16_filtro_status
+
+
+ Test Files  4 passed (4)
+      Tests  12 passed (12)
+   Start at  11:06:28
+   Duration  6.35s (environment 68%, setup 16%, tests 12%, import 3%)
+
+exit code: 0
+
+> docker run --rm -v "${PWD}/api:/app" -w /app php:8.2-cli php tests/run.php
+request returned 500 Internal Server Error for API route and version http://%2F%2F.%2Fpipe%2FdockerDesktopLinuxEngine/_ping, check if the server supports the requested API version
+exit code: 1

@@ -1,0 +1,52 @@
+> npx vitest run src/lib/api.test.js   (RED - ciclo 1: cliente HTTP)
+
+ RUN  v5.1.0 C:/Users/finge/Downloads/exemplo_aula16_filtro_status
+
+ ❯ src/lib/api.test.js (5 tests | 2 failed) 16ms
+   ❯ API client (5)
+     × sends the chosen status encoded in the GET query string 5ms
+     × escapes reserved characters so the status cannot add other parameters 1ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/lib/api.test.js > API client > sends the chosen status encoded in the GET query string
+AssertionError: expected 'http://localhost:3000/api/index.php' to be 'http://localhost:3000/api/index.php?s…' // Object.is equality
+
+Expected: "http://localhost:3000/api/index.php?status=confirmada"
+Received: "http://localhost:3000/api/index.php"
+
+ ❯ src/lib/api.test.js:20:51
+     18|     await loadCatalog('confirmada')
+     19|     const expected = new URL('api/index.php?status=confirmada', docume…
+     20|     expect(fetchMock.mock.calls[0][0].toString()).toBe(expected.toStri…
+       |                                                   ^
+     21|     expect(fetchMock.mock.calls[0][1].method).toBe('GET')
+     22|   })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/lib/api.test.js > API client > escapes reserved characters so the status cannot add other parameters
+AssertionError: expected '' to be '?status=a%26b%3Dc' // Object.is equality
+
+- Expected
++ Received
+
+- ?status=a%26b%3Dc
+
+ ❯ src/lib/api.test.js:28:47
+     26|     vi.stubGlobal('fetch', fetchMock)
+     27|     await loadCatalog('a&b=c')
+     28|     expect(fetchMock.mock.calls[0][0].search).toBe('?status=a%26b%3Dc')
+       |                                               ^
+     29|   })
+     30|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 3 passed (5)
+   Start at  11:05:16
+   Duration  4.29s (transform 62%, environment 31%, setup 6%)
+
+exit code: 1
